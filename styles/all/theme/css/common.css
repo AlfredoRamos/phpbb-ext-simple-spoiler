@@ -8,6 +8,7 @@
 .spoiler-title {
 	overflow: hidden;
 }
+
 .spoiler-header {
 	display: flex;
 	flex-wrap: wrap;
@@ -15,14 +16,17 @@
 	align-items: flex-start;
 	cursor: pointer;
 }
+
 .spoiler-header:before {
 	font-size: 1em;
 	padding-right: 0;
 }
+
 .spoiler-header:before,
 .spoiler[open] > .spoiler-header:before {
 	content: '';
 }
+
 .spoiler-title {
 	white-space: nowrap;
 	text-overflow: ellipsis;
@@ -31,6 +35,7 @@
 	min-width: 0;
 	max-width: 100%;
 }
+
 .spoiler-status {
 	text-align: center;
 	flex: 0 0 auto;
@@ -39,6 +44,7 @@
 	max-width: 100%;
 	margin-left: 3px;
 }
+
 .spoiler-header::-webkit-details-marker {
 	display: none;
 }
